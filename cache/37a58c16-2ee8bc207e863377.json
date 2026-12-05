@@ -1,0 +1,7 @@
+{
+ "tool": "ask_user",
+ "args": {
+  "item": "cob_method"
+ },
+ "reason": "Sensitivity analysis identified cob_method as the item with the largest swing (72000.00). I must ask about the items from sensitivity questions, largest swing first."
+}

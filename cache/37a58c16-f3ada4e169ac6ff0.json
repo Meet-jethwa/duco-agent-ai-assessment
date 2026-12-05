@@ -1,0 +1,5 @@
+{
+ "tool": "run_cob",
+ "args": {},
+ "reason": "We have read the input and retrieved the plan details; the next logical step in the COB workflow is to run COB calculations."
+}

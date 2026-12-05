@@ -1,0 +1,7 @@
+{
+ "tool": "get_plan",
+ "args": {
+  "insurer": "Insurer1"
+ },
+ "reason": "Retrieve the plan details for Insurer1 to begin processing the coordination of benefits."
+}

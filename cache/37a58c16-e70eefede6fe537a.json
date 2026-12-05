@@ -1,0 +1,5 @@
+{
+ "tool": "read_input",
+ "args": {},
+ "reason": "We need to read the input data first to understand the case details and determine which insurer to query."
+}

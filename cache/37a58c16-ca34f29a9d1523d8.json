@@ -1,0 +1,13 @@
+{
+ "patient": "Priya Sen",
+ "service_from": "2026-09-07",
+ "total": "Rs 30000",
+ "lines": [
+  {
+   "amount": "Rs 3000"
+  },
+  {
+   "amount": "Rs 27000"
+  }
+ ]
+}

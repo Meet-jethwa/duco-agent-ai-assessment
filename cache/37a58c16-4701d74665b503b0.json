@@ -1,0 +1,16 @@
+{
+ "patient": "Aarav Sen",
+ "side": "Right knee",
+ "planned_date": "2026-12-18",
+ "total": "Rs 450000",
+ "lines": [
+  {
+   "cpt": "29888",
+   "amount": "Rs 350000"
+  },
+  {
+   "cpt": "29881",
+   "amount": "Rs 100000"
+  }
+ ]
+}

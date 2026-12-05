@@ -1,0 +1,116 @@
+{
+ "invoice": {
+  "patient": {
+   "value": "Priya Sen",
+   "snippet": "Patient: Priya Sen"
+  },
+  "service_from": {
+   "value": "2026-09-07",
+   "snippet": "2026-09-07"
+  },
+  "complaint": {
+   "value": "chronic back pain",
+   "snippet": "Complaint: chronic back pain"
+  },
+  "total": {
+   "value": "30000",
+   "snippet": "Rs 30000"
+  },
+  "admin_note": {
+   "value": "pt completed course, pls pay!",
+   "snippet": "pt completed course, pls pay!"
+  },
+  "lines": [
+   {
+    "description": "Physical Therapy Evaluation (1)",
+    "amount": "3000",
+    "snippet": "Physical Therapy Evaluation (1)  Rs 3000"
+   },
+   {
+    "description": "Therapeutic Exercise (9 sessions)",
+    "amount": "27000",
+    "snippet": "Therapeutic Exercise (9 sessions)  Rs 27000"
+   }
+  ]
+ },
+ "mri": {
+  "patient": {
+   "value": "Aarav Sen",
+   "snippet": "Patient: Aarav Sen"
+  },
+  "side": {
+   "value": "left",
+   "snippet": "MRI LEFT KNEE - RADIOLOGY REPORT"
+  },
+  "history": {
+   "value": "sports injury.",
+   "snippet": "History: sports injury."
+  },
+  "findings": [
+   {
+    "value": "ACL tear",
+    "snippet": "complete tear of the anterior cruciate ligament (ACL)."
+   },
+   {
+    "value": "medial meniscus tear",
+    "snippet": "medial meniscus tear."
+   }
+  ],
+  "impression": {
+   "value": "complete ACL tear and medial meniscus tear, left knee.",
+   "snippet": "Impression: complete ACL tear and medial meniscus tear, left knee."
+  }
+ },
+ "estimate": {
+  "patient": {
+   "value": "Aarav Sen",
+   "snippet": "Patient: Aarav Sen"
+  },
+  "side": {
+   "value": "left",
+   "snippet": "Left knee"
+  },
+  "planned_date": {
+   "value": "2026-12-18",
+   "snippet": "2026-12-18"
+  },
+  "total": {
+   "value": "450000",
+   "snippet": "Rs 450000"
+  },
+  "lines": [
+   {
+    "cpt": "29888",
+    "description": "Arthroscopically aided ACL reconstruction",
+    "amount": "350000",
+    "snippet": "CPT 29888 Arthroscopically aided ACL reconstruction  Rs 350000"
+   },
+   {
+    "cpt": "29881",
+    "description": "Arthroscopy knee surgical, meniscectomy",
+    "amount": "100000",
+    "snippet": "CPT 29881 Arthroscopy knee surgical, meniscectomy  Rs 100000"
+   }
+  ]
+ },
+ "query": {
+  "speaker": {
+   "value": "Aarav Sen",
+   "snippet": "Hi DuCO-Agent, I need to get my knee operated on soon, and Priya has some physical therapy bills lying around. We have Insurer1 (Plan A) and Insurer2 (Plan B). Can you help us figure out which plan pays first for my surgery and her bills? How much will we actually have to pay out of our own pocket? Also, we need the pre-auth letters generated for both insurers so we don't end up with a claim rejection. Please help!"
+  },
+  "questions": [
+   {
+    "value": "Can you help us figure out which plan pays first for my surgery and her bills?",
+    "snippet": "Can you help us figure out which plan pays first for my surgery and her bills?"
+   },
+   {
+    "value": "How much will we actually have to pay out of our own pocket?",
+    "snippet": "How much will we actually have to pay out of our own pocket?"
+   },
+   {
+    "value": "Also, we need the pre-auth letters generated for both insurers so we don't end up with a claim rejection.",
+    "snippet": "Also, we need the pre-auth letters generated for both insurers so we don't end up with a claim rejection."
+   }
+  ]
+ }
+}

@@ -1,0 +1,5 @@
+{
+ "tool": "sensitivity",
+ "args": {},
+ "reason": "Run sensitivity analysis after obtaining the base case patient total to identify key variables and swings."
+}

@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.pyc
+.env
+.pytest_cache/
+.venv/
+venv/
+/outputs/
+/trace.json
+/cost_flow.png
+/briefing.mp3
+/briefing_script.txt
+*.log
+
+open_prs.sh

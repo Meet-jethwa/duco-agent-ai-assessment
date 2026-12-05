@@ -1,0 +1,3 @@
+*.pdf binary
+inputs/*.txt text eol=lf
+inputs_conflict/*.txt text eol=lf

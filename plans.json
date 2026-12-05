@@ -1,0 +1,33 @@
+{
+  "disclaimer": "INVENTED PLAN TERMS FOR ASSESSMENT ONLY — NOT REAL POLICY DATA",
+  "plans": {
+    "Insurer1": {
+      "plan_id": "Plan A",
+      "insurer": "Insurer1",
+      "members": {
+        "Priya Sen": "primary",
+        "Aarav Sen": "dependent"
+      },
+      "annual_deductible_per_member": "10000.00",
+      "insurer_share": "0.80",
+      "pre_auth_required_cpts": ["29888", "29881"],
+      "opd_physio_covered": "assumed",
+      "cob_method": "unspecified",
+      "multiple_procedure_reduction_29881": "unspecified"
+    },
+    "Insurer2": {
+      "plan_id": "Plan B",
+      "insurer": "Insurer2",
+      "members": {
+        "Aarav Sen": "primary",
+        "Priya Sen": "dependent"
+      },
+      "annual_deductible_per_member": "25000.00",
+      "insurer_share": "0.90",
+      "pre_auth_required_cpts": ["29888", "29881"],
+      "opd_physio_covered": "assumed",
+      "cob_method": "unspecified",
+      "multiple_procedure_reduction_29881": "unspecified"
+    }
+  }
+}

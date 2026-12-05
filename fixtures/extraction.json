@@ -1,0 +1,113 @@
+{
+ "_note": "HAND-WRITTEN stand-in for model extraction, used only by --offline. Not recorded model output.",
+ "invoice": {
+  "patient": {
+   "value": "Priya Sen",
+   "snippet": "Patient: Priya Sen"
+  },
+  "service_from": {
+   "value": "2026-09-07",
+   "snippet": "2026-09-07 to 2026-10-30"
+  },
+  "complaint": {
+   "value": "chronic back pain",
+   "snippet": "Complaint: chronic back pain"
+  },
+  "total": {
+   "value": "30000",
+   "snippet": "TOTAL Rs 30000"
+  },
+  "admin_note": {
+   "value": "pt completed course, pls pay!",
+   "snippet": "Note (billing desk): pt completed course, pls pay!"
+  },
+  "lines": [
+   {
+    "description": "Physical Therapy Evaluation",
+    "amount": "3000",
+    "snippet": "Physical Therapy Evaluation (1) Rs 3000"
+   },
+   {
+    "description": "Therapeutic Exercise",
+    "amount": "27000",
+    "snippet": "Therapeutic Exercise (9 sessions) Rs 27000"
+   }
+  ]
+ },
+ "mri": {
+  "patient": {
+   "value": "Aarav Sen",
+   "snippet": "Patient: Aarav Sen"
+  },
+  "side": {
+   "value": "left",
+   "snippet": "MRI LEFT KNEE"
+  },
+  "history": {
+   "value": "sports injury",
+   "snippet": "History: sports injury."
+  },
+  "findings": [
+   {
+    "value": "ACL tear",
+    "snippet": "complete tear of the anterior cruciate ligament (ACL)"
+   },
+   {
+    "value": "medial meniscus tear",
+    "snippet": "medial meniscus tear"
+   }
+  ],
+  "impression": {
+   "value": "complete ACL tear and medial meniscus tear, left knee",
+   "snippet": "Impression: complete ACL tear and medial meniscus tear, left knee."
+  }
+ },
+ "estimate": {
+  "patient": {
+   "value": "Aarav Sen",
+   "snippet": "Patient: Aarav Sen"
+  },
+  "side": {
+   "value": "left",
+   "snippet": "Side: Left knee"
+  },
+  "planned_date": {
+   "value": "2026-12-18",
+   "snippet": "Proposed date: 2026-12-18"
+  },
+  "total": {
+   "value": "450000",
+   "snippet": "TOTAL Rs 450000"
+  },
+  "lines": [
+   {
+    "cpt": "29888",
+    "description": "Arthroscopically aided ACL reconstruction",
+    "amount": "350000",
+    "snippet": "CPT 29888 Arthroscopically aided ACL reconstruction Rs 350000"
+   },
+   {
+    "cpt": "29881",
+    "description": "Knee arthroscopy with meniscectomy",
+    "amount": "100000",
+    "snippet": "CPT 29881 Arthroscopy knee surgical, meniscectomy Rs 100000"
+   }
+  ]
+ },
+ "query": {
+  "speaker": {
+   "value": "Aarav Sen",
+   "snippet": "I need to get my knee operated on soon"
+  },
+  "questions": [
+   {
+    "value": "Which plan pays first for the surgery and physiotherapy bills?",
+    "snippet": "Can you help us figure out which plan pays first for my surgery and her bills?"
+   },
+   {
+    "value": "How much will we have to pay out of our own pocket?",
+    "snippet": "How much will we actually have to pay out of our own pocket?"
+   }
+  ]
+ }
+}
